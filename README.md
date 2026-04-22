@@ -1,2 +1,7 @@
-# demo-consultorio-odontologico-comunitario
-Demo web para Consultorio odontológico comunitario — diseñada por eterlab.
+# Consultorio odontológico comunitario
+
+Sitio web demo diseñado por [eterlab.](https://eterlab.co)
+
+## Editar
+
+Modificá `index.html` para personalizar el sitio.
